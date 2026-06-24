@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<div id="greeting"></div>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雅雯的云上书房</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="loader">
+
+    <h1 id="typing"></h1>
+
+    <p>
+    Loading...
+    </p>
+
+ </div>
+
+    <!-- 导航栏 -->
+
+    <nav>
+
+        <div class="logo">
+            🌸 云上书房
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#home">首页</a>
+            </li>
+
+            <li>
+                <a href="#about">关于我</a>
+            </li>
+
+            <li>
+                <a href="#passion">我的热爱</a>
+            </li>
+           <li>
+                <a href="#message">留言板</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- 云朵 -->
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+
+    <!-- 首页 -->
+
+    <section id="home">
+
+        <div class="hero">
+
+            <span class="tag">
+                ☁️ Digital Garden
+            </span>
+           <img src="assets/images/人物.jpg"
+            class="hero-avatar">
+            <h1>
+                雅雯的云上书房
+            </h1>
+
+            <p>
+                在文字与晚风之间生长
+            </p>
+
+            <a href="#about" class="btn">
+                开始探索 →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- 关于我 -->
+
+    <section id="about" class="reveal">
+
+        <h2>
+            📖 关于我
+        </h2>
+
+        <div class="book">
+
+            <div class="card">
+
+                <h3>
+                    你好，我是雅雯 🌸
+                </h3>
+
+                <p>
+                    汉语言文学专业学生。
+                </p>
+
+                <p>
+                    喜欢阅读、写作与表达。
+                </p>
+
+                <p>
+                    热爱记录生活中的美好瞬间。
+                </p>
+
+                <p>
+                    希望把这里建成属于自己的数字花园。
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    我的技能树 🌱
+                </h3>
+
+                <div class="skill">
+                    💃 拉丁舞
+                </div>
+
+                <div class="skill">
+                    🏸 羽毛球
+                </div>
+
+                <div class="skill">
+                    💪 健身
+                </div>
+
+                <div class="skill">
+                    🇬🇧 英语
+                </div>
+
+                <div class="skill">
+                    🎤 主持
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 我的热爱 -->
+
+    <section id="passion" class="reveal">
+
+        <h2>
+            ✨ 我的热爱
+        </h2>
+
+        <div class="passion-grid">
+
+            <div class="passion-card">
+
+                <img src="assets/images/latin.jpg">
+
+                <div class="card-content">
+
+                    <h3>
+                        💃 拉丁舞
+                    </h3>
+
+                    <p>
+                        热爱舞台与节奏，
+                        在音乐中表达自己。
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="passion-card">
+
+                <img src="assets/images/badminton.jpg">
+
+                <div class="card-content">
+
+                    <h3>
+                        🏸 羽毛球
+                    </h3>
+
+                    <p>
+                        保持活力，
+                        享受挥拍的快乐。
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="passion-card">
+
+                <img src="assets/images/fitness.jpg">
+
+                <div class="card-content">
+
+                    <h3>
+                        💪 健身
+                    </h3>
+
+                    <p>
+                        用坚持遇见更好的自己。
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="passion-card">
+
+                <img src="assets/images/host.jpg">
+
+                <div class="card-content">
+
+                    <h3>
+                        🎤 主持
+                    </h3>
+
+                    <p>
+                        喜欢表达，
+                        享受站上舞台的时刻。
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="passion-card">
+
+                <img src="assets/images/爬雪山.jpg">
+
+                <div class="card-content">
+
+                    <h3>
+                        🏔️ 爬雪山
+                    </h3>
+
+                    <p>
+                        喜欢挑战未知，
+                        也喜欢站在山顶看世界。
+                    </p>
+
+                </div>
+
+            </div>
+<div class="passion-card">
+
+    <img src="assets/images/摄影.jpg">
+
+    <div class="card-content">
+
+        <h3>📷 摄影</h3>
+
+        <p>
+            用镜头收藏日常，
+            记录光影与四季。
+        </p>
+
+    </div>
+
+</div>
+        </div>
+
+    </section>
+<div class="music-player">
+
+    <div class="disc-wrap">
+
+        <div class="disc" id="disc">
+
+            <img src="assets/images/头像.jpg">
+
+        </div>
+
+    </div>
+
+    <div class="song-info">
+
+        <h4>特别的人</h4>
+
+        <p>方大同</p>
+
+    </div>
+
+    <audio
+        id="audio"
+        src="assets/music/特别的人.mp3">
+    </audio>
+
+    <div class="progress-box">
+
+        <span id="currentTime">
+            00:00
+        </span>
+
+        <input
+            type="range"
+            id="progress"
+            value="0">
+
+        <span id="duration">
+            00:00
+        </span>
+
+    </div>
+
+    <div class="controls">
+
+        <button>
+            ⏮
+        </button>
+
+        <button id="playBtn">
+            ▶
+        </button>
+
+        <button>
+            ⏭
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<section id="life" class="reveal">
+
+<h2>📷 我的生活</h2>
+
+<div class="life-grid">
+
+<div class="life-card">
+<img src="assets/images/天空.jpg">
+<span>🌤️ 天空</span>
+</div>
+
+<div class="life-card">
+<img src="assets/images/校园.jpg">
+<span>🎓 校园</span>
+</div>
+
+<div class="life-card">
+<img src="assets/images/野餐.jpg">
+<span>🧺 野餐</span>
+</div>
+
+<div class="life-card">
+<img src="assets/images/头像.jpg">
+<span>🌸 我</span>
+</div>
+
+</div>
+<section id="message">
+
+<h2>💌 留言板</h2>
+
+<div class="message-box">
+
+<textarea
+placeholder="欢迎来到我的云上书房...">
+</textarea>
+
+<button>
+发送留言
+</button>
+
+</div>
+
+</section>
+</section>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
